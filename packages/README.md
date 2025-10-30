@@ -1,6 +1,6 @@
-# sunglasses
+# sunglasses-ui
 
-sunglasses 统一组件库 - 基于 Vue 3 的现代化组件库，包含组件、工具、主题和钩子。
+sunglasses-ui 统一组件库 - 基于 Vue 3 的现代化组件库，包含组件、工具、主题和钩子。
 
 ## ✨ 特性
 
@@ -15,11 +15,11 @@ sunglasses 统一组件库 - 基于 Vue 3 的现代化组件库，包含组件�
 ## 📦 安装
 
 ```bash
-npm install sunglasses
+npm install sunglasses-ui
 # 或
-pnpm add sunglasses
+pnpm add sunglasses-ui
 # 或
-yarn add sunglasses
+yarn add sunglasses-ui
 ```
 
 ## 🚀 快速开始
@@ -27,8 +27,8 @@ yarn add sunglasses
 ### 完整导入
 
 ```javascript
-import sl from 'sunglasses'
-import 'sunglasses/styles'
+import sl from 'sunglasses-ui'
+import 'sunglasses-ui/styles'
 import { createApp } from 'vue'
 
 const app = createApp()
@@ -39,26 +39,26 @@ app.use(sl)
 
 ```javascript
 // 导入组件
-import { SlButton, SlHeader } from 'sunglasses'
+import { SlButton, SlHeader } from 'sunglasses-ui'
 
 // 导入工具函数
-import { someUtilFunction } from 'sunglasses'
+import { someUtilFunction } from 'sunglasses-ui'
 
 // 导入 hooks
-import { useNamespace } from 'sunglasses'
+import { useNamespace } from 'sunglasses-ui'
 
 // 导入样式
-import 'sunglasses/styles'
+import 'sunglasses-ui/styles'
 ```
 
 ### 子包导入
 
 ```javascript
 // 从子包导入
-import { slButton } from 'sunglasses/components'
-import { someUtilFunction } from 'sunglasses/utils'
-import { useNamespace } from 'sunglasses/hooks'
-import 'sunglasses/styles'
+import { slButton } from 'sunglasses-ui/components'
+import { someUtilFunction } from 'sunglasses-ui/utils'
+import { useNamespace } from 'sunglasses-ui/hooks'
+import 'sunglasses-ui/styles'
 ```
 
 ## 📚 组件使用
@@ -122,7 +122,7 @@ pnpm clean
 ### 项目结构
 
 ```
-sunglasses/
+sunglasses-ui/
 ├── packages/           # 核心包
 │   ├── components/     # 组件库
 │   ├── hooks/         # 组合式 API
