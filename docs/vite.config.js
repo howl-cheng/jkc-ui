@@ -1,12 +1,12 @@
 import { defineConfig } from 'vite'
 import path from 'path'
 import vue from '@vitejs/plugin-vue'
-import px2rem from 'postcss-px2rem' // 引入rem包
 
 import AutoImport from 'unplugin-auto-import/vite'
 import Components from 'unplugin-vue-components/vite'
 import { ElementPlusResolver } from 'unplugin-vue-components/resolvers'
 import { createSvgIconsPlugin } from 'vite-plugin-svg-icons'
+import pxtorem from 'postcss-pxtorem'
 
 export default defineConfig({
 
@@ -31,14 +31,21 @@ export default defineConfig({
     extensions: ['.mjs', '.js', '.ts', '.jsx', '.tsx', '.json', '.vue']
   },
   css: {
-    loaderOptions: {
-      postcss: {
-        plugins: [
-          px2rem({
-            remUnit: 100
-          })
-        ]
-      }
+    postcss: {
+      plugins: [
+        pxtorem({
+          // 1rem = 100px（结合 src/utils/rem.js 中的 baseSize）
+          rootValue: 100,
+          propList: ['*'],
+          mediaQuery: false,
+          // 不排除 node_modules，确保第三方样式也会被转换
+          // 如需排除，可设置为 /ignore/i 或函数
+          replace: true,
+          minPixelValue: 1,
+          unitPrecision: 6,
+          selectorBlackList: ['van']
+        })
+      ]
     },
     preprocessorOptions: {
       scss: {
@@ -49,7 +56,7 @@ export default defineConfig({
   server: {
     proxy: {
       '/api': {
-        target: 'http://140.249.196.27:8088',
+        target: 'http://localhost:8088',
         changeOrigin: true,
         ws: true,
         rewrite: (p) => p.replace(/^\/api/, '')

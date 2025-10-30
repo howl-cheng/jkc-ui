@@ -1,6 +1,9 @@
 <template>
   <div class="index-page">
-    <div class="index-page-header"></div>
+    <div class="index-page-header">
+      <el-button type="primary">111</el-button>
+      <jkc-button type="primary" label="111"></jkc-button>
+    </div>
   </div>
 </template>
 
@@ -8,9 +11,4 @@
 </script>
 
 <style scoped lang="scss">
-.index-page {
-  width: 100%;
-  height: 100%;
-  background: #fff;
-}
 </style>
