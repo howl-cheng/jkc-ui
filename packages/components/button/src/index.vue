@@ -3,7 +3,7 @@
 </template>
 
 <script lang="ts"> 
-  export default { name: "jkc-button" }
+  export default { name: "sl-button" }
 </script>
 
 <script lang="ts" setup>

@@ -1,8 +1,8 @@
 <template>
   <div class="index-page">
-    <div class="index-page-header">
-      <el-button type="primary">111</el-button>
-      <jkc-button type="primary" label="111"></jkc-button>
+    <div class="index-page-header"></div>
+    <div class="index-page-content">
+      
     </div>
   </div>
 </template>

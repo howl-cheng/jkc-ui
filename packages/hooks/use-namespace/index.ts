@@ -2,8 +2,8 @@
  * BEM命名规范hooks
  * 提供默认命名空间和相关的BEM命名方法
  */
-const defaultNamespace = 'jkc'
-const statePrefix = "jkc-is-"
+const defaultNamespace = 'sl'
+const statePrefix = "sl-is-"
 const _bem = (namespace: string, block: string, blockSuffix?: string, element?: string, modifier?: string) => {
   let classname = `${namespace}-${block}`
   if (blockSuffix) {

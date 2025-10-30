@@ -1,7 +1,7 @@
-import JkcButton from './button'
-import JkcHeader from './header'
+import SlButton from './button'
+import SlHeader from './header'
 
-const components = [JkcButton, JkcHeader]
+const components = [SlButton, SlHeader]
 
 const install = (app: any) => {  // 明确 app 类型
   components.forEach(component => {
@@ -9,6 +9,6 @@ const install = (app: any) => {  // 明确 app 类型
   })
 }
 
-export { JkcButton, JkcHeader }
+export { SlButton, SlHeader }
 
 export default install

@@ -1,11 +1,11 @@
-# JKC UI
+# sunglasses
 
-JKC 统一组件库 - 基于 Vue 3 的组件库
+sunglasses 统一组件库 - 基于 Vue 3 的组件库
 
 ## 📦 项目结构
 
 ```
-jkc-ui/
+sunglasses/
 ├── packages/           # 核心包
 │   ├── components/     # 组件库
 │   ├── hooks/         # 组合式 API

@@ -1,6 +1,24 @@
-.index-page {
+.index-page{
   width: 100%;
-  height: 0.6rem;
-  background: #fff;
-  border-bottom: 1px solid #e5e5e5;
+  height: 100%;
+  background: #cac2c2;
+  overflow: auto;
+  .index-page-header {
+    width: 100%;
+    height: 0.6rem;
+    background: #fff;
+    border-bottom: 1px solid #e5e5e5;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+  }
+  .index-page-content {
+    width: 100%;
+    height: 100%;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
 }

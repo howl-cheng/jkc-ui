@@ -1,6 +1,6 @@
 import { withInstall } from "../../utils/install"
 import Button from "./src/index.vue"
 
-const JkcButton = withInstall(Button)
+const SlButton = withInstall(Button)
 
-export default JkcButton
+export default SlButton

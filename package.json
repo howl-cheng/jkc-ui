@@ -1,7 +1,7 @@
 {
-  "name": "jkc-library",
+  "name": "sunglasses",
   "version": "1.0.0",
-  "description": "JKC 统一组件库 - 基于 Vue 3 的现代化组件库",
+  "description": "sunglasses 统一组件库 - 基于 Vue 3 的现代化组件库",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@10.18.2",
@@ -20,7 +20,7 @@
     "typescript",
     "monorepo"
   ],
-  "author": "JKC Team",
+  "author": "sunglasses Team",
   "license": "MIT",
   "workspaces": [
     "packages/*",

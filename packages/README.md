@@ -1,6 +1,6 @@
-# JKC UI
+# sunglasses
 
-JKC 统一组件库 - 基于 Vue 3 的现代化组件库，包含组件、工具、主题和钩子。
+sunglasses 统一组件库 - 基于 Vue 3 的现代化组件库，包含组件、工具、主题和钩子。
 
 ## ✨ 特性
 
@@ -15,11 +15,11 @@ JKC 统一组件库 - 基于 Vue 3 的现代化组件库，包含组件、工具
 ## 📦 安装
 
 ```bash
-npm install jkc-ui
+npm install sunglasses
 # 或
-pnpm add jkc-ui
+pnpm add sunglasses
 # 或
-yarn add jkc-ui
+yarn add sunglasses
 ```
 
 ## 🚀 快速开始
@@ -27,38 +27,38 @@ yarn add jkc-ui
 ### 完整导入
 
 ```javascript
-import JkcLibrary from 'jkc-ui'
-import 'jkc-ui/styles'
+import sl from 'sunglasses'
+import 'sunglasses/styles'
 import { createApp } from 'vue'
 
 const app = createApp()
-app.use(JkcLibrary)
+app.use(sl)
 ```
 
 ### 按需导入
 
 ```javascript
 // 导入组件
-import { JkcButton, JkcHeader } from 'jkc-ui'
+import { SlButton, SlHeader } from 'sunglasses'
 
 // 导入工具函数
-import { someUtilFunction } from 'jkc-ui'
+import { someUtilFunction } from 'sunglasses'
 
 // 导入 hooks
-import { useNamespace } from 'jkc-ui'
+import { useNamespace } from 'sunglasses'
 
 // 导入样式
-import 'jkc-ui/styles'
+import 'sunglasses/styles'
 ```
 
 ### 子包导入
 
 ```javascript
 // 从子包导入
-import { JkcButton } from 'jkc-ui/components'
-import { someUtilFunction } from 'jkc-ui/utils'
-import { useNamespace } from 'jkc-ui/hooks'
-import 'jkc-ui/styles'
+import { slButton } from 'sunglasses/components'
+import { someUtilFunction } from 'sunglasses/utils'
+import { useNamespace } from 'sunglasses/hooks'
+import 'sunglasses/styles'
 ```
 
 ## 📚 组件使用
@@ -67,7 +67,7 @@ import 'jkc-ui/styles'
 
 ```vue
 <template>
-  <JkcButton 
+  <sl-Button 
     label="点击我" 
     type="primary" 
     size="medium"
@@ -86,7 +86,7 @@ const handleClick = () => {
 
 ```vue
 <template>
-  <JkcHeader title="页面标题" />
+  <sl-Header title="页面标题" />
 </template>
 ```
 
@@ -122,7 +122,7 @@ pnpm clean
 ### 项目结构
 
 ```
-jkc-library/
+sunglasses/
 ├── packages/           # 核心包
 │   ├── components/     # 组件库
 │   ├── hooks/         # 组合式 API
@@ -134,7 +134,7 @@ jkc-library/
 
 ## 📝 组件 API
 
-### JkcButton
+### SlButton
 
 | 属性 | 类型 | 默认值 | 说明 |
 |------|------|--------|------|

@@ -6,7 +6,7 @@
 import { defineComponent } from 'vue'
 
 export default defineComponent({
-  name: 'jkc-header'
+  name: 'sl-header'
 })
 </script>
 
